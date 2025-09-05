@@ -1,0 +1,14 @@
+{
+    // Recommended VS Code extensions for this project
+    "recommendations": [
+        "ms-python.python", // Python support
+        "ms-python.pylint", // Linting for Python
+        "ms-python.vscode-pylance", // Python language server
+        "ms-toolsai.jupyter", // Jupyter notebooks
+        "ms-toolsai.jupyter-keymap", // Jupyter keymaps
+        "ms-toolsai.jupyter-renderers", // Jupyter renderers
+        "ms-python.vscode-python-envs", // Python environment management
+        "ms-python.debugpy", // Debugging for Python
+
+    ]
+}
